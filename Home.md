@@ -59,5 +59,7 @@ A Behuman representa uma nova era no e-commerce, onde a humanização e a intera
 
 Abaixo, está um vídeo demonstrativo da Behuman em funcionamento:
 
-📽️ [[Clique aqui para assistir ao vídeo](sandbox:"C:\Users\prisc\Downloads\behuman.mp4")](sandbox:"C:\Users\prisc\Downloads\behuman.mp4")
-
+<video width="700" controls>
+  <source src="https://drive.google.com/file/d/1AhSSde7gvxyiNoEIN0g9TmPDbevxeDet/view?usp=sharing" type="video/mp4">
+  Seu navegador não suporta a tag de vídeo.
+</video>
