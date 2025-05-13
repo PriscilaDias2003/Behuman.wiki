@@ -52,14 +52,3 @@ Desde o lançamento, a Behuman já está em uso e recebeu feedback positivo de s
 ## Conclusão
 
 A Behuman representa uma nova era no e-commerce, onde a humanização e a interação são fundamentais para o sucesso das vendas online. Com uma base técnica sólida e um foco na personalização e segurança, a plataforma está pronta para evoluir e se adaptar às necessidades do mercado, garantindo uma experiência de compra única e envolvente.
-
----
-
-## Demonstração em Vídeo
-
-Abaixo, está um vídeo demonstrativo da Behuman em funcionamento:
-
-<video width="700" controls>
-  <source src="https://drive.google.com/file/d/1AhSSde7gvxyiNoEIN0g9TmPDbevxeDet/view?usp=sharing" type="video/mp4">
-  Seu navegador não suporta a tag de vídeo.
-</video>
